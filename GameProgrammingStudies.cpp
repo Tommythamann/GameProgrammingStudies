@@ -1,12 +1,18 @@
-// GameProgrammingStudies.cpp : This file contains the 'main' function. Program execution begins and ends there.
-//
+#include "Header.h"
 
-#include <iostream>
+void RunCar()
+{
+    std::cout << "Vroom VROOOOOOOM.\n";
+}
 
 int main()
 {
     std::cout << "Hello World!\n";
-    std::cout << "alo, this is tomi.";
+    std::cout << "alo, this is tomi.\n";
+
+    DriveNow();
+
+    return 0;
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
